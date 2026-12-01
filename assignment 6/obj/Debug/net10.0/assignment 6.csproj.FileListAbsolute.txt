@@ -1,0 +1,15 @@
+C:\Users\hp\source\repos\assignment 6\assignment 6\obj\Debug\net10.0\assignment 6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\assignment 6\assignment 6\obj\Debug\net10.0\assignment 6.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\assignment 6\assignment 6\obj\Debug\net10.0\assignment 6.AssemblyInfo.cs
+C:\Users\hp\source\repos\assignment 6\assignment 6\obj\Debug\net10.0\assignment 6.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\assignment 6\assignment 6\bin\Debug\net10.0\assignment 6.exe
+C:\Users\hp\source\repos\assignment 6\assignment 6\bin\Debug\net10.0\assignment 6.deps.json
+C:\Users\hp\source\repos\assignment 6\assignment 6\bin\Debug\net10.0\assignment 6.runtimeconfig.json
+C:\Users\hp\source\repos\assignment 6\assignment 6\bin\Debug\net10.0\assignment 6.dll
+C:\Users\hp\source\repos\assignment 6\assignment 6\bin\Debug\net10.0\assignment 6.pdb
+C:\Users\hp\source\repos\assignment 6\assignment 6\obj\Debug\net10.0\assignment 6.dll
+C:\Users\hp\source\repos\assignment 6\assignment 6\obj\Debug\net10.0\refint\assignment 6.dll
+C:\Users\hp\source\repos\assignment 6\assignment 6\obj\Debug\net10.0\assignment 6.pdb
+C:\Users\hp\source\repos\assignment 6\assignment 6\obj\Debug\net10.0\assignment 6.genruntimeconfig.cache
+C:\Users\hp\source\repos\assignment 6\assignment 6\obj\Debug\net10.0\ref\assignment 6.dll
+C:\Users\hp\source\repos\assignment 6\assignment 6\obj\Debug\net10.0\assignme.DC6C9D67.Up2Date
