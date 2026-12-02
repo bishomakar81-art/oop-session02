@@ -1,4 +1,34 @@
-﻿using assignment_6;
+﻿//Question 1 (a):
+
+//A class is a reference type, while a struct is a value type. When we assign a class variable to another variable,
+//    the reference is copied, so both variables refer to the same object. When we assign a struct variable to another variable, its value is copied.
+
+
+//Question 1 (b):
+
+//Classes are more suitable for large applications because they support inheritance, polymorphism, and reference sharing. 
+//    They also make it easier to organize complex objects and reuse code
+
+//Question 2:
+//a) Which class is the parent class?
+
+//Answer: Shipment
+
+//b) Which class is the child class?
+
+//Answer: ExpressShipment
+
+//c) What members are inherited by ExpressShipment?
+
+//Answer: TrackingCode.
+
+//d) Why is inheritance better than duplicating the same code in multiple classes?
+
+//Answer:
+
+//Inheritance promotes code reusability, reduces code duplication, and makes the application easier to maintai
+
+using assignment_6;
 using System;
 
 class program
